@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.10] - 2026-12-04
+
+- TAG: [v0.1.10][0.1.10t]
+- COVERAGE: 99.18% -- 121/122 lines in 3 files
+- BRANCH COVERAGE: 87.50% -- 21/24 branches in 3 files
+- 43.48% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 67 project files since the last release:
   - code and tests (3)
   - configuration (2)
@@ -42,17 +59,11 @@ Please file a bug if you notice a violation of semantic versioning.
   Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
   (with `fail-fast: false` and `Jitujoshi71/soft-fail`) so macOS runner starvation does not turn the Current MRI badge red.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [0.1.9] - 2026-10-21
 
@@ -303,7 +314,9 @@ Please file a bug if you notice a violation of semantic versioning.
   git author metadata.
 - Corrected the gemspec public author email to use `floss@galtzo.com`.
 
-[Unreleased]: https://github.com/appraisal-rb/gem_mine/compare/v0.1.9...HEAD
+[Unreleased]: https://github.com/appraisal-rb/gem_mine/compare/v0.1.10...HEAD
+[0.1.10]: https://github.com/appraisal-rb/gem_mine/compare/v0.1.9...v0.1.10
+[0.1.10t]: https://github.com/appraisal-rb/gem_mine/releases/tag/v0.1.10
 [0.1.9]: https://github.com/appraisal-rb/gem_mine/compare/v0.1.8...v0.1.9
 [0.1.9t]: https://github.com/appraisal-rb/gem_mine/releases/tag/v0.1.9
 [0.1.8]: https://github.com/appraisal-rb/gem_mine/compare/v0.1.7...v0.1.8
