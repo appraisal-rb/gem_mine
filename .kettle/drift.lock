@@ -1,13 +1,4 @@
 {
-  "- code and tests (1)\n- dependencies (2)": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        71,
-        138
-      ]
-    }
-  ],
   "config: .licenserc.yaml\nmode: \"check\"": [
     {
       "file": ".github/workflows/license-eye.yml",
