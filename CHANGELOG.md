@@ -22,14 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 12 project files since the last release:
-  - dependencies (9)
-  - documentation (1)
-  - other (2)
-
-- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
-  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
-
 ### Deprecated
 
 ### Removed
@@ -37,6 +29,23 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [0.1.11] - 2026-12-04
+
+- TAG: [v0.1.11][0.1.11t]
+- COVERAGE: 99.18% -- 121/122 lines in 3 files
+- BRANCH COVERAGE: 87.50% -- 21/24 branches in 3 files
+- 43.48% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 12 project files since the last release:
+  - dependencies (9)
+  - documentation (1)
+  - other (2)
+
+- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
+  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
 
 ## [0.1.10] - 2026-12-04
 
@@ -322,7 +331,9 @@ Please file a bug if you notice a violation of semantic versioning.
   git author metadata.
 - Corrected the gemspec public author email to use `floss@galtzo.com`.
 
-[Unreleased]: https://github.com/appraisal-rb/gem_mine/compare/v0.1.10...HEAD
+[Unreleased]: https://github.com/appraisal-rb/gem_mine/compare/v0.1.11...HEAD
+[0.1.11]: https://github.com/appraisal-rb/gem_mine/compare/v0.1.10...v0.1.11
+[0.1.11t]: https://github.com/appraisal-rb/gem_mine/releases/tag/v0.1.11
 [0.1.10]: https://github.com/appraisal-rb/gem_mine/compare/v0.1.9...v0.1.10
 [0.1.10t]: https://github.com/appraisal-rb/gem_mine/releases/tag/v0.1.10
 [0.1.9]: https://github.com/appraisal-rb/gem_mine/compare/v0.1.8...v0.1.9
