@@ -10,7 +10,7 @@ GIT
 PATH
   remote: .
   specs:
-    gem_mine (0.1.11)
+    gem_mine (0.1.12)
       version_gem (~> 1.1, >= 1.1.17)
 
 GEM
@@ -714,7 +714,7 @@ CHECKSUMS
   emoji_regex (15.0.0) sha256=a508b2c0bee561169564e0aec96085020c900520d335e5533fd8e78e59493829
   erb (6.0.7) sha256=c5ca6dc25b0ef974a44dc8f59fe847577122483b1968a38dec305c60bf91ee92
   gem_bench (2.0.7) sha256=5a9d05482c231027c0c9107b84098afa848d0e9f8b3866f3ba30306a158b09d0
-  gem_mine (0.1.11)
+  gem_mine (0.1.12)
   geom2d (0.4.1) sha256=ea0998ea90c4f2752e24fe13d85a4f89bee689d151316140ebcc6369bf634ed9
   gitmoji-regex (2.0.19) sha256=c4b01f86e675cfc1a3e469c4cf42cf0d4f1d721c792f24ea4079639550eb07fe
   hexapdf (1.11.2) sha256=c69ea394cc1c4b291ee17cbf2707956ad975948db4f9cf7b9d9d3bfca87b5f1c
