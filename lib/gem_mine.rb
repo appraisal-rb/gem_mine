@@ -42,7 +42,8 @@ module GemMine
       :summary,
       :license,
       :homepage,
-      :required_ruby_version
+      :required_ruby_version,
+      :files
 
     def initialize(
       name,
@@ -54,6 +55,7 @@ module GemMine
       license: DEFAULT_LICENSE,
       homepage: nil,
       required_ruby_version: DEFAULT_REQUIRED_RUBY_VERSION,
+      files: {},
       verbose: false
     )
       @name = name.to_s
@@ -65,6 +67,7 @@ module GemMine
       @license = license
       @homepage = homepage || "#{DEFAULT_HOMEPAGE_BASE}/#{@name}"
       @required_ruby_version = required_ruby_version
+      @files = files.to_h { |relative, contents| [relative.to_s, contents.to_s] }
       @verbose = verbose
     end
 
@@ -72,6 +75,7 @@ module GemMine
       FileUtils.mkdir_p(lib_dir)
       write_gemspec
       write_lib_file
+      write_extra_files
       self
     end
 
@@ -152,7 +156,7 @@ module GemMine
           s.version = #{version.inspect}
           s.authors = #{author.inspect}
           s.summary = #{summary.inspect}
-          s.files   = #{lib_file.inspect}
+          s.files   = #{[lib_file, *files.keys].uniq.inspect}
           s.license = #{license.inspect}
           s.homepage = #{homepage.inspect}
           s.required_ruby_version = #{required_ruby_version.inspect}
@@ -162,6 +166,16 @@ module GemMine
 
     def write_lib_file
       File.write(lib_path, "$#{name}_version = #{version.inspect}\n")
+    end
+
+    # Extra files, relative to the root, packaged into the gem alongside the
+    # main lib file. An entry for lib_file replaces its default contents.
+    def write_extra_files
+      files.each do |relative, contents|
+        target = File.join(root, relative)
+        FileUtils.mkdir_p(File.dirname(target))
+        File.write(target, contents)
+      end
     end
 
     def run(*command, chdir:, env: {})

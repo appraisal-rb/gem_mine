@@ -26,6 +26,22 @@ RSpec.describe GemMine::Scaffold do
     end
   end
 
+  it "packages extra files into the installed gem" do
+    inside_tmp do |dir|
+      gem_home = dir.join("gems")
+      described_class.new(
+        "multi",
+        root: dir.join("multi"),
+        gem_home: gem_home,
+        files: {"lib/multi/extra.rb" => "$multi_extra = true\n", "lib/multi.rb" => "require \"multi/extra\"\n"}
+      ).create.build.install
+
+      installed = gem_home.join("gems/multi-1.0.0")
+      expect(installed.join("lib/multi/extra.rb").read).to eq("$multi_extra = true\n")
+      expect(installed.join("lib/multi.rb").read).to eq("require \"multi/extra\"\n")
+    end
+  end
+
   it "builds and installs the scaffolded gem into a caller-controlled GEM_HOME" do
     inside_tmp do |dir|
       gem_home = dir.join("gems")
