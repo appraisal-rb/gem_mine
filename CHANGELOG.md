@@ -20,6 +20,10 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+- `files:` option for `Scaffold.new` / `GemMine.scaffold`: extra files
+  (relative path => contents) packaged into the gem with the main lib file
+  ([#13](https://github.com/appraisal-rb/gem_mine/issues/13)).
+
 ### Changed
 
 ### Deprecated

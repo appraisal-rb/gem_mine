@@ -90,6 +90,22 @@ GemMine.scaffold(
 )
 ```
 
+For gems with more than one file, pass `files:` (relative path => contents).
+The files are packaged into the gem alongside `lib/<name>.rb`; an entry for
+that path replaces its default contents:
+
+```ruby
+GemMine.scaffold(
+  "multi",
+  root: File.join(build_root, "multi"),
+  gem_home: gem_home,
+  files: {
+    "lib/multi.rb" => "require \"multi/extra\"\n",
+    "lib/multi/extra.rb" => "module Multi; end\n"
+  }
+)
+```
+
 ## 🦷 FLOSS Funding
 
 While appraisal-rb tools are free software and will always be, the project would benefit immensely from some funding.
