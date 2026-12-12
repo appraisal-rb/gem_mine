@@ -10,7 +10,7 @@ GIT
 PATH
   remote: .
   specs:
-    gem_mine (0.1.12)
+    gem_mine (0.1.13)
       version_gem (~> 1.1, >= 1.1.17)
 
 GEM
@@ -147,7 +147,7 @@ GEM
       prism (>= 1.3.0)
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
-    json (3.2.0)
+    json (3.3.0)
     json-merge (8.0.1)
       ast-merge (= 8.0.1)
       tree_haver (= 8.0.1)
@@ -308,15 +308,15 @@ GEM
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
-    prism (2.2.0)
-    prism (2.2.0-aarch64-linux-gnu)
-    prism (2.2.0-aarch64-linux-musl)
-    prism (2.2.0-arm-linux-gnu)
-    prism (2.2.0-arm-linux-musl)
-    prism (2.2.0-arm64-darwin)
-    prism (2.2.0-x86_64-darwin)
-    prism (2.2.0-x86_64-linux-gnu)
-    prism (2.2.0-x86_64-linux-musl)
+    prism (2.3.0)
+    prism (2.3.0-aarch64-linux-gnu)
+    prism (2.3.0-aarch64-linux-musl)
+    prism (2.3.0-arm-linux-gnu)
+    prism (2.3.0-arm-linux-musl)
+    prism (2.3.0-arm64-darwin)
+    prism (2.3.0-x86_64-darwin)
+    prism (2.3.0-x86_64-linux-gnu)
+    prism (2.3.0-x86_64-linux-musl)
     prism-merge (8.0.1)
       ast-merge (= 8.0.1)
       prism (~> 2.1)
@@ -628,7 +628,7 @@ PLATFORMS
 DEPENDENCIES
   addressable (>= 2.10.0, < 3)
   anonymous_loader (~> 0.1, >= 0.1.5)
-  appraisal2 (~> 3.2, >= 3.2.8)
+  appraisal2 (~> 3.2, >= 3.2.9)
   appraisal2-rubocop (~> 1.0, >= 1.0.7)
   benchmark (~> 0.5, >= 0.5.0)
   bundler-audit (~> 0.9.3)
@@ -720,13 +720,13 @@ CHECKSUMS
   emoji_regex (15.0.0) sha256=a508b2c0bee561169564e0aec96085020c900520d335e5533fd8e78e59493829
   erb (6.0.7) sha256=c5ca6dc25b0ef974a44dc8f59fe847577122483b1968a38dec305c60bf91ee92
   gem_bench (2.0.8) sha256=b7a46b3b5cda1949678d6375292137793fd620e1cbea8d843d55cc12b1289a40
-  gem_mine (0.1.12)
+  gem_mine (0.1.13)
   geom2d (0.5.0) sha256=8e96336f4fcddfe5d7858b225744f6198b271b87d5ad5063fe07d6c01efbfb98
   gitmoji-regex (2.0.19) sha256=c4b01f86e675cfc1a3e469c4cf42cf0d4f1d721c792f24ea4079639550eb07fe
   hexapdf (1.11.2) sha256=c69ea394cc1c4b291ee17cbf2707956ad975948db4f9cf7b9d9d3bfca87b5f1c
   io-console (0.9.5) sha256=83dd9bbf4c4680416629245b39cd4212eb5f4d9a4ea91804870c1f6b846414d5
   irb (1.19.0) sha256=55ee56acbdd6c9fe06a2e6909f46a24e5c41f45f16906bab04e8049cf46f1d27
-  json (3.2.0) sha256=4a4e222a9ee6ffb296ab3171b6b39d85fec83afc4e7b57eee17edf68c74aec87
+  json (3.3.0) sha256=94cf56d788d6c3f7728e8e8d8d1a33f6423f8497a65239c0710dd6a3320f4a0a
   json-merge (8.0.1) sha256=6cb757119bd1c3a87f777516a6f8a01193330774f73b2f67e65fb95d24d1d9e4
   kettle-changelog (1.0.28) sha256=d3eb20e2d64e5f0e3686cdfee2275623ef54d57a4ef50d53de0f38790fc1daeb
   kettle-deps-floor (0.1.8) sha256=69583745399bbbb6be4676842f9eea682e33da79f2ab5775aa42b73711efe308
@@ -768,15 +768,15 @@ CHECKSUMS
   plain-merge (8.0.1) sha256=1a6710838455648b94e57ad25e2d7eff925ac4488c1a3b58b168fd4c473a0cad
   pp (0.6.4) sha256=dfcb0fce700c41456265922884f9fe195d7fbb0674a3578e6c0f69588e82b570
   prettyprint (0.2.1) sha256=d555d57ea6d7cf001d4774b693546a6bd88bec1e778ddffb5c60b68ceec4b7d4
-  prism (2.2.0) sha256=34e8bfae4d247e14d24e21b3db8486745d3e6683582d5103ceff6372f674d1c1
-  prism (2.2.0-aarch64-linux-gnu) sha256=8b39a2c36d3bf2b377eddf9668bedbb814a40a7b753cc7f1eb2d59aa4dd23bfb
-  prism (2.2.0-aarch64-linux-musl) sha256=18f9e0c75aaa91bd242ac1cad8147ec5da77b8880c5c127c9ccbf25555e1d175
-  prism (2.2.0-arm-linux-gnu) sha256=c4ff0dac5fba0f42dce15ff0dd8e62a5f2cbc5b2808db93727ef70031f32036b
-  prism (2.2.0-arm-linux-musl) sha256=a9c4f3987edf833437fda1cced31505721f163eb327b8bfeb90c8a29eceb4bd2
-  prism (2.2.0-arm64-darwin) sha256=df4b99c09e5e5289c7208ac32fd2fa0b92a86abc921a216993374f21c17696dd
-  prism (2.2.0-x86_64-darwin) sha256=18459993aac1540c74ccc1972e59b8208fb0bda2b9f4e31b836b4d3c0527be17
-  prism (2.2.0-x86_64-linux-gnu) sha256=be8d63b7769a6c0fe78a17768f42ac9d1a747cb138dc1ea2440c7216e7969eaf
-  prism (2.2.0-x86_64-linux-musl) sha256=36883d2b8d9f17500fb4fa61b46f07982123b07d0b2cd61b37157a5ac3095b47
+  prism (2.3.0) sha256=1a12f07cfc8627ae13036759d3b02347752badaadd596a2e98b88d12f38d3ad3
+  prism (2.3.0-aarch64-linux-gnu) sha256=ff27b3b05bed81018e58ea5f2ecf581105e1e674364317e917546146d559a4d6
+  prism (2.3.0-aarch64-linux-musl) sha256=db53559b8d4ae4c750155a6a5832ebab2ed8ca39733b7aadf8faeab87688ba70
+  prism (2.3.0-arm-linux-gnu) sha256=d44b027baa19e08054759e30b31aff621e369d38c8f4e17653c782c965f1915f
+  prism (2.3.0-arm-linux-musl) sha256=63dbff22557be6207a279a521569f9a1eeac9b75bf65492405cf63df3df6ce5a
+  prism (2.3.0-arm64-darwin) sha256=eb3e9d3553ab777df9551da6f98490b5235f3823ad42dc8704a58c007bd32c04
+  prism (2.3.0-x86_64-darwin) sha256=0d4c420f30979e0f4596f154627b8b869df1e0a01676887059185c227463ab78
+  prism (2.3.0-x86_64-linux-gnu) sha256=c8773b11d91c60c8dd93d5933fe964cea754b0450dfa968456fa559bb8653839
+  prism (2.3.0-x86_64-linux-musl) sha256=e431e11aa598aef88563449db6f58bb60217634be1721f662af8d8a3e4d4261c
   prism-merge (8.0.1) sha256=5f64beec06ff75a9c076f8c84ff34b221db36a5cdec92aaa239bbaca766f1fb4
   psych (5.5.2) sha256=9d6a247a4e709011ad065b91116478c658b552c0211348b1d5f35cf9098580ec
   psych-merge (8.0.1) sha256=f8abeef922052464a10f7ccef2cb1fc5666802b8d000e194f1baa3a4991f88c6
