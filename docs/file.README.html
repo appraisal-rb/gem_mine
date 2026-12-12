@@ -156,6 +156,21 @@ GemMine.clean(process_root)
 )
 </code></pre>
 
+<p>For gems with more than one file, pass <code>files:</code> (relative path =&gt; contents).<br>
+The files are packaged into the gem alongside <code>lib/&lt;name&gt;.rb</code>; an entry for<br>
+that path replaces its default contents:</p>
+
+<pre class="code language-ruby"><code class="language-ruby">GemMine.scaffold(
+  &quot;multi&quot;,
+  root: File.join(build_root, &quot;multi&quot;),
+  gem_home: gem_home,
+  files: {
+    &quot;lib/multi.rb&quot; =&gt; &quot;require \&quot;multi/extra\&quot;\n&quot;,
+    &quot;lib/multi/extra.rb&quot; =&gt; &quot;module Multi; end\n&quot;
+  }
+)
+</code></pre>
+
 <h2 id="-floss-funding">🦷 FLOSS Funding</h2>
 
 <p>While appraisal-rb tools are free software and will always be, the project would benefit immensely from some funding.<br>
@@ -263,7 +278,7 @@ appreciate it if you suggest to your company to become a appraisal-rb sponsor.</
     <tr>
       <td>Source</td>
       <td>
-<a href="https://gitlab.com/appraisal-rb/gem_mine"><img src="https://img.shields.io/badge/GitLab-FBA326?style=for-the-badge&amp;logo=Gitlab&amp;logoColor=orange" alt="Source on GitLab.com"></a> <a href="https://codeberg.org/appraisal-rb/gem_mine"><img src="https://img.shields.io/badge/CodeBerg-4893CC?style=for-the-badge&amp;logo=CodeBerg&amp;logoColor=blue" alt="Source on CodeBerg.org"></a> <a href="https://github.com/appraisal-rb/gem_mine"><img src="https://img.shields.io/badge/GitHub-238636?style=for-the-badge&amp;logo=GitHub&amp;logoColor=green" alt="Source on GitHub.com"></a> <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://img.shields.io/badge/KLOC-0.122-FFDD67.svg?style=for-the-badge&amp;logo=YouTube&amp;logoColor=blue" alt="The best SHA: dQw4w9WgXcQ!"></a>
+<a href="https://gitlab.com/appraisal-rb/gem_mine"><img src="https://img.shields.io/badge/GitLab-FBA326?style=for-the-badge&amp;logo=Gitlab&amp;logoColor=orange" alt="Source on GitLab.com"></a> <a href="https://codeberg.org/appraisal-rb/gem_mine"><img src="https://img.shields.io/badge/CodeBerg-4893CC?style=for-the-badge&amp;logo=CodeBerg&amp;logoColor=blue" alt="Source on CodeBerg.org"></a> <a href="https://github.com/appraisal-rb/gem_mine"><img src="https://img.shields.io/badge/GitHub-238636?style=for-the-badge&amp;logo=GitHub&amp;logoColor=green" alt="Source on GitHub.com"></a> <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://img.shields.io/badge/KLOC-0.129-FFDD67.svg?style=for-the-badge&amp;logo=YouTube&amp;logoColor=blue" alt="The best SHA: dQw4w9WgXcQ!"></a>
 </td>
     </tr>
     <tr>

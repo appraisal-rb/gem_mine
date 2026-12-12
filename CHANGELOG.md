@@ -20,10 +20,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
-- `files:` option for `Scaffold.new` / `GemMine.scaffold`: extra files
-  (relative path => contents) packaged into the gem with the main lib file
-  ([#13](https://github.com/appraisal-rb/gem_mine/issues/13)).
-
 ### Changed
 
 ### Deprecated
@@ -33,6 +29,19 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [0.1.13] - 2026-12-11
+
+- TAG: [v0.1.13][0.1.13t]
+- COVERAGE: 99.22% -- 128/129 lines in 3 files
+- BRANCH COVERAGE: 87.50% -- 21/24 branches in 3 files
+- 44.68% documented
+
+### Added
+
+- `files:` option for `Scaffold.new` / `GemMine.scaffold`: extra files
+  (relative path => contents) packaged into the gem with the main lib file
+  ([#13](https://github.com/appraisal-rb/gem_mine/issues/13)).
 
 ## [0.1.12] - 2026-12-06
 
@@ -353,7 +362,9 @@ Please file a bug if you notice a violation of semantic versioning.
   git author metadata.
 - Corrected the gemspec public author email to use `floss@galtzo.com`.
 
-[Unreleased]: https://github.com/appraisal-rb/gem_mine/compare/v0.1.12...HEAD
+[Unreleased]: https://github.com/appraisal-rb/gem_mine/compare/v0.1.13...HEAD
+[0.1.13]: https://github.com/appraisal-rb/gem_mine/compare/v0.1.12...v0.1.13
+[0.1.13t]: https://github.com/appraisal-rb/gem_mine/releases/tag/v0.1.13
 [0.1.12]: https://github.com/appraisal-rb/gem_mine/compare/v0.1.11...v0.1.12
 [0.1.12t]: https://github.com/appraisal-rb/gem_mine/releases/tag/v0.1.12
 [0.1.11]: https://github.com/appraisal-rb/gem_mine/compare/v0.1.10...v0.1.11
